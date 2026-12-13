@@ -6,8 +6,8 @@
 **Pune, Maharashtra, India** • Focused on **C**, **Java**, and **Core Computer Science Fundamentals**
 
 [![GitHub](https://img.shields.io/badge/GitHub-gauravmore1160-181717?style=for-the-badge&logo=github)](https://github.com/gauravmore1160)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gaurav_More-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-handle)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Gaurav_More-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Gauravmore1160)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=PASTE_YOUR_GMAIL_HERE)
 
 </div>
 
