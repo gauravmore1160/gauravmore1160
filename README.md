@@ -3,11 +3,10 @@
 # Gaurav Sanjay More
 ### Aspiring Software Engineer | Data Structures, Algorithms & Core Systems Engineering
 
-**Pune, Maharashtra, India** • Building Scalable Logic, Modular Software & First-Principles CS Foundations
+**Pune, Maharashtra, India** • [Portfolio](https://gauravmore116.netlify.app/) • Building Scalable Logic, Modular Software & First-Principles CS Foundations
 
 [![GitHub](https://img.shields.io/badge/GitHub-gauravmore1160-181717?style=for-the-badge&logo=github)](https://github.com/gauravmore1160)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gaurav_More-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Gauravmore1160)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://gauravmore116.netlify.app/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=PASTE_YOUR_GMAIL_HERE)
 
 </div>
@@ -60,4 +59,42 @@
     </td>
   </tr>
   <tr>
-    <td><a href="https
+    <td><a href="https://github.com/gauravmore1160/C_Programming"><b>Systems-Fundamentals</b></a></td>
+    <td>
+- Low-level programming internals: memory management, pointer arithmetic, storage classes, arrays, string buffers, and multi-file header architecture.
+    </td>
+    <td align="center">
+      <code>Systems</code><br><br>
+      <b>Core Internals</b><br>
+      <i>Active</i>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Engineering Principles
+
+- **First-Principles Mastery:** Implementing data structures and core algorithms from scratch to understand time/space trade-offs beneath high-level standard libraries.
+- **Defensive Engineering:** Explicit state initialization, input-stream sanitization, boundary validation, and structured test-case verification.
+- **Clean Repository Hygiene:** Logical directory hierarchies, descriptive naming conventions, and step-by-step `README.md` documentation across every module.
+
+---
+
+### Technical Toolkit
+
+- **Programming Languages:** Java, C++, C
+- **Core CS & Architecture:** Data Structures & Algorithms, Object-Oriented Programming (OOP), Memory & Pointer Mechanics, Algorithmic Complexity, Bitwise & Matrix Logic
+- **Developer Tooling:** Git, GitHub, JVM / GCC Toolchains, PowerShell Automation, VS Code
+
+---
+
+### Build Roadmap & Progress
+
+- [x] **Singly Linear Linked List (`Data_Structures`)** — 30-step milestone progression & complete CRUD implementation
+- [x] **Doubly Linear Linked List (`Data_Structures`)** — 12-step bidirectional pointer progression & complete implementation
+- [x] **Logic Building Phase 1 (`01-Basics-and-Arithmetic`)** — Programs 001–050 refactored, categorized, and indexed
+- [ ] **Circular Linked Lists, Stacks & Queues** — Next multi-language milestone series in `Data_Structures`
+- [ ] **Logic Building Phases 2–6** — Completing categorization & documentation for Programs 051–470
+
+---
