@@ -5,8 +5,8 @@
 
 **Pune, Maharashtra, India** • Building Scalable Logic, Modular Software & First-Principles CS Foundations
 
-[![GitHub](https://img.shields.io/badge/GitHub-gauravmore1160-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gauravmore1160)
-[![Portfolio](https://img.shields.io/badge/Portfolio-gauravmore116.netlify.app-10B981?style=for-the-badge&logo=netlify&logoColor=white)](https://gauravmore116.netlify.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-gauravmore116.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://gauravmore116.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-gauravmore1160-181717?style=for-the-badge&logo=github)](https://github.com/gauravmore1160)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Gaurav_More-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Gauravmore1160)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=PASTE_YOUR_GMAIL_HERE)
 
@@ -45,44 +45,3 @@
       <b>42 Milestones</b><br>
       <i>Active</i>
     </td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/gauravmore1160/Logic-Building-Practice"><b>Logic-Building-Practice</b></a></td>
-    <td>
-- Systematic archive of <b>470+ algorithmic and logic problems</b> implemented across multiple programming paradigms.<br>
-- Organized into 6 core domains: <i>Arithmetic & I/O, Loops & Number Theory, Patterns, Arrays & Matrices, Strings, and Recursion & Bitwise</i>.<br>
-- Emphasizes input validation, boundary testing, and clean modular decomposition.
-    </td>
-    <td align="center">
-      <code>Java</code> <code>C++</code> <code>C</code><br><br>
-      <b>470+ Problems</b><br>
-      <i>In Progress</i>
-    </td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/gauravmore1160/C_Programming"><b>Systems-Fundamentals</b></a></td>
-    <td>
-- Low-level programming internals: memory management, pointer arithmetic, storage classes, arrays, string buffers, and multi-file header architecture.
-    </td>
-    <td align="center">
-      <code>Systems</code><br><br>
-      <b>Core Internals</b><br>
-      <i>Active</i>
-    </td>
-  </tr>
-</table>
-
----
-
-### Engineering Principles
-
-- **First-Principles Mastery:** Implementing data structures and core algorithms from scratch to understand time/space trade-offs beneath high-level standard libraries.
-- **Defensive Engineering:** Explicit state initialization, input-stream sanitization, boundary validation, and structured test-case verification.
-- **Clean Repository Hygiene:** Logical directory hierarchies, descriptive naming conventions, and step-by-step `README.md` documentation across every module.
-
----
-
-### Technical Toolkit
-
-- **Programming Languages:** Java, C++, C
-- **Core CS & Architecture:** Data Structures & Algorithms
